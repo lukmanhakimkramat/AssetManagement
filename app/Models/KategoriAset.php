@@ -14,12 +14,5 @@ class KategoriAset extends Model
 
     protected $keyType = 'string';
 
-    protected $fillable = [
-        'id_kategori',
-        'nama_kategori',
-        'Deskripsi',
-    ];
-
-    const CREATED_AT = 'Created_at';
-    const UPDATED_AT = 'Update_at';
+    protected $fillable = [ 'id_kategori', 'nama_kategori', 'deskripsi', ];
 }
